@@ -48,6 +48,7 @@ const pathPermissions = [
   { path: '/unregistered-orders', permission: 'orders.view' },
   { path: '/unregistered-orders-by-shop', permission: 'orders.view' },
   { path: '/exports', permission: 'reports.view' },
+  { path: '/reports-builder', permission: 'reports.view' },
   { path: '/export-large', permission: 'reports.view' },
   { path: '/reports', permission: 'reports.view' },
   { path: '/orders-comparison', permission: 'reports.view' },

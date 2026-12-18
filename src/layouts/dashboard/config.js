@@ -12,6 +12,7 @@ import DashboardOutlinedIcon from '@mui/icons-material/DashboardOutlined';
 import SettingsOutlinedIcon from '@mui/icons-material/SettingsOutlined';
 import CategoryOutlinedIcon from '@mui/icons-material/CategoryOutlined';
 import PointOfSaleOutlinedIcon from '@mui/icons-material/PointOfSaleOutlined';
+import FilePresentOutlinedIcon from '@mui/icons-material/FilePresentOutlined';
 
 export const items = [
   {
@@ -36,6 +37,12 @@ export const items = [
     path: "/big-orders",
     permission: "orders.view",
     icon: <AssignmentOutlinedIcon fontSize="small" />,
+  },
+  {
+    title: "Constructor de reportes",
+    path: "/reports-builder",
+    permission: "reports.view",
+    icon: <FilePresentOutlinedIcon fontSize="small" />,
   },
   {
     title: "Reportes",
